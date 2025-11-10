@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Top Max</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">TOP MAX</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="secao-cardapio">
+            <h1>Cardápio Completo Top Max</h1>
+
+            <h2>🍔 Lanches Especiais</h2>
+            <div class="container-produtos">
+                <article class="card-produto">
+                    <img src="imagens/Mc bacon.jpg" alt="Max Bacon">
+                    <h3>Max Bacon</h3>
+                    <p>Pão brioche, hambúrguer de 180g, muito bacon e molho secreto.</p>
+                    <p class="preco">R$ 32,50</p>
+                    <button class="btn-adicionar">Adicionar ao Pedido</button>
+                </article>
+
+                <article class="card-produto">
+                    <img src="imagens/Hamburguer frango Mega.jpg" alt="Mega Chicken">
+                    <h3>Mega Chicken</h3>
+                    <p>Frango crocante, alface, tomate e maionese de alho.</p>
+                    <p class="preco">R$ 28,00</p>
+                    <button class="btn-adicionar">Adicionar ao Pedido</button>
+                </article>
+
+                <article class="card-produto">
+                    <img src="imagens/Hamburguer vegetal.jpg" alt="Veggie Power">
+                    <h3>Veggie Power</h3>
+                    <p>Hambúrguer de grão de bico, queijo coalho e rúcula.</p>
+                    <p class="preco">R$ 30,00</p>
+                    <button class="btn-adicionar">Adicionar ao Pedido</button>
+                </article>
+            </div>
+
+            <h2>🥤 Bebidas Geladas</h2>
+            <div class="container-produtos">
+                <article class="card-produto">
+                    <img src="imagens/Coca cola guarana soda.png" alt="Refrigerantes">
+                    <h3>Refrigerantes</h3>
+                    <p>Coca-Cola, Guaraná, Soda — sempre gelados.</p>
+                    <p class="preco">R$ 7,00</p>
+                    <button class="btn-adicionar">Adicionar ao Pedido</button>
+                </article>
+
+                <article class="card-produto">
+                    <img src="imagens/Sucos naturais.jpg" alt="Sucos Naturais">
+                    <h3>Suco Natural</h3>
+                    <p>Sabores do dia: Laranja, Morango, Goiaba, Uva e Maracujá.</p>
+                    <p class="preco">R$ 9,00</p>
+                    <button class="btn-adicionar">Adicionar ao Pedido</button>
+                </article>
+            </div>
+
+            <h2>🍰 Sobremesas</h2>
+            <div class="container-produtos">
+                <article class="card-produto">
+                    <img src="imagens/Brown de sorvete.jpg" alt="Brownie Top">
+                    <h3>Brownie Top</h3>
+                    <p>Acompanha uma bola de sorvete de creme.</p>
+                    <p class="preco">R$ 16,00</p>
+                    <button class="btn-adicionar">Adicionar ao Pedido</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="secao-tabela">
+            <h2>Combos e Promoções</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Combo</th>
+                        <th>Itens Inclusos</th>
+                        <th>Preço Especial</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Combo Max Casal</td>
+                        <td>2 Max Bacon + 2 Batatas Max + 2 Refrigerantes</td>
+                        <td>R$ 75,00</td>
+                    </tr>
+                    <tr>
+                        <td>Combo Família</td>
+                        <td>4 Lanches à escolha + 4 Batatas + 1 Sobremesa</td>
+                        <td>R$ 130,00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="secao-pedido" id="contato">
+            <h2>Finalizar Pedido</h2>
+            <form action="#" method="POST">
+                <label for="nome">Seu Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Seu E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="endereco">Endereço:</label>
+                <input type="text" id="endereco" name="endereco" required>
+
+                <label for="observacoes">Observações:</label>
+                <textarea id="observacoes" name="observacoes" rows="4"></textarea>
+
+                <button type="submit" class="btn-enviar">Enviar Pedido</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Top Max Lanchonete. Todos os direitos reservados.</p>
+        <p>Contato: (11) 99999-9999 | Email: <a href="mailto:contato@topmax.com.br">contato@topmax.com.br</a></p>
+        <p>Redes Sociais: <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+    </footer>
+
+</body>
+</html>
